@@ -1,0 +1,28 @@
+{
+  "title": "I Know You Want It",
+  "description": "",
+  "tags": [],
+  "sourceFile": "I Know You Want It.mp4",
+  "segmentTime": 3,
+  "subtitles": [
+    {
+      "id": "indonesian",
+      "lang": "id",
+      "label": "Indonesia",
+      "file": "subs/indonesian.vtt",
+      "sourceFile": "I Know You Want It.Indonesian.srt",
+      "cues": 1802,
+      "default": true
+    },
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "I Know You Want It.English.srt",
+      "cues": 1602,
+      "default": false
+    }
+  ],
+  "createdAt": "2026-12-18T11:34:51Z"
+}
